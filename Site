@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como publicar seu site - Faz pra mim</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+        h1, h2 {
+            color: #2c3e50;
+        }
+        .step {
+            background: #f8f9fa;
+            border-left: 4px solid #3498db;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 5px 5px 0;
+        }
+        code {
+            background: #eee;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+        .screenshot {
+            width: 100%;
+            border: 1px solid #ddd;
+            margin: 10px 0;
+        }
+        .tip {
+            background: #e7f5ff;
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Como publicar seu site gratuitamente</h1>
+    
+    <div class="step">
+        <h2>Passo 1: Salve o código em um arquivo</h2>
+        <p>Copie todo o código HTML que recebeu e salve em um arquivo com o nome <code>index.html</code></p>
+    </div>
+    
+    <div class="step">
+        <h2>Passo 2: Crie uma conta no GitHub</h2>
+        <p>Acesse <a href="https://github.com" target="_blank">github.com</a> e crie uma conta gratuita se ainda não tiver.</p>
+    </div>
+    
+    <div class="step">
+        <h2>Passo 3: Crie um novo repositório</h2>
+        <p>No GitHub, clique em "New repository" e dê um nome como <code>fazpramim-site</code>.</p>
+        <p>Deixe como público e não marque a opção de inicializar com README.</p>
+    </div>
+    
+    <div class="step">
+        <h2>Passo 4: Faça upload do arquivo</h2>
+        <p>Na página do repositório, clique em "Add file" > "Upload files".</p>
+        <p>Arraste o arquivo <code>index.html</code> para a área de upload ou clique para selecionar.</p>
+    </div>
+    
+    <div class="step">
+        <h2>Passo 5: Ative o GitHub Pages</h2>
+        <p>Vá em "Settings" > "Pages".</p>
+        <p>Em "Source", selecione a branch <code>main</code> (ou <code>master</code>).</p>
+        <p>Clique em "Save".</p>
+    </div>
+    
+    <div class="step">
+        <h2>Passo 6: Acesse seu site</h2>
+        <p>Seu site estará disponível em: <code>https://seuusuario.github.io/fazpramim-site</code></p>
+        <p>Pode levar alguns minutos para ficar disponível após a configuração.</p>
+    </div>
+    
+    <div class="tip">
+        <h3>Dica importante:</h3>
+        <p>Se quiser personalizar ainda mais seu site posteriormente, você pode:</p>
+        <ul>
+            <li>Adicionar mais páginas HTML</li>
+            <li>Incluir imagens em uma pasta "images"</li>
+            <li>Adicionar um domínio personalizado (há opções gratuitas como .tk, .ml)</li>
+        </ul>
+    </div>
+    
+    <h2>Vídeo tutorial (em português):</h2>
+    <p>Recomendo assistir a este tutorial para visualizar o processo:</p>
+    <iframe width="100%" height="400" src="https://www.youtube.com/embed/kB6eSqen8Sk" frameborder="0" allowfullscreen></iframe>
+</body>
+</html>
